@@ -51,6 +51,10 @@ _http._tcp.local
 ...
 ```
 
+## 测试
+
+完整测试用例、结果与覆盖率见 [TEST_REPORT.md](./TEST_REPORT.md)。
+
 ## 说明
 
 - mDNS 仅在**同一二层广播域**内可靠；跨路由网段需目标主机支持单播 mDNS 响应。
